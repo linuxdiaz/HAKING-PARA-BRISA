@@ -1,79 +1,160 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>EMANUELITO CC</title>
+
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
+    <!-- ==========================
+       MENÚ DE NAVEGACIÓN
+  =========================== -->
+
     <header>
       <nav>
-        <div class="logo">JUEGA TODOS LOS JUEGOS CON BRISA VERASTEGUI</div>
+        <div class="logo">HAKEAMOS A BRISA VERSTEGUI</div>
+
         <ul class="nav-links">
-          <li><a href="#">inicio</a></li>
-          <li><a href="#propiedades">propiedades</a></li>
-          <li><a href="#Contacto">Contacto</a></li>
+          <li><a href="#hero">INICIO</a></li>
+          <li><a href="#propiedades">VER MÁS</a></li>
+          <li><a href="#Contacto">CONTACTO</a></li>
         </ul>
       </nav>
     </header>
 
     <main>
+      <!-- ==========================
+         PORTADA PRINCIPAL
+    =========================== -->
+
       <section id="hero">
         <h1>Bienvenido a Emanuelito CC</h1>
+
         <p>Encuentra tu diversión con nosotros.</p>
-        <button class="cta-button">Ver Propiedades</button>
+
+        <button class="cta-button" onclick="abrirModal(0)">Ver más</button>
       </section>
 
+      <!-- ==========================
+         TARJETAS DE PROGRAMAS
+    =========================== -->
+
       <section id="propiedades">
-        <h2>TIPOS DE RECURSOS</h2>
+        <h2>PROGRAMAS PARA HAKING</h2>
+
         <div class="propiedades-grid">
+          <!-- TARJETA 1 -->
+
           <div class="propiedades-card">
-            <img src="img/pc gama alta.jpg" alt="fondo de rei" />
-            <h3>JUEGOS DE ALTOS RECURSOS</h3>
-            <p class="JUEGOS">00000</p>
+            <img src="img/pc gama alta.jpg" alt="PC de gama alta" />
+
+            <h3>888 RAT V1.3.3</h3>
+
+            <p class="JUEGOS">_________________________________________</p>
+
             <p class="descripcion">
-              LOS MEJORES JUEGOS PARA PODER DISFRUTAR DESPUES DE UN LARGO
-              TRABAJO
+              888 RAT V1.3.3 Explicación: Troyano de acceso remoto
+              multiplataforma que ataca a Windows, Linux y Android.
             </p>
-            <button>Ver detalles</button>
+
+            <button onclick="abrirModal(0)">Ver detalles</button>
           </div>
+
+          <!-- TARJETA 2 -->
+
           <div class="propiedades-card">
-            <img src="img/pc gama media.jpg" alt="fondo de rei" />
-            <h3>JUEGOS DE MEDIO RECURSOS</h3>
-            <p class="JUEGOS">00000</p>
+            <img src="img/pc gama media.jpg" alt="PC de gama media" />
+
+            <h3>DESERT RAT</h3>
+
+            <p class="JUEGOS">_________________________________________</p>
+
             <p class="descripcion">
-              LOS MEJORES JUEGOS PARA PODER DISFRUTAR DESPUES DE UN LARGO
-              TRABAJO
+              Desert Rat 2026: Seguimiento técnica y SEO completa sobre malware
+              para Android
             </p>
-            <button>Ver detalles</button>
+
+            <button onclick="abrirModal(1)">Ver detalles</button>
           </div>
+
+          <!-- TARJETA 3 -->
+
           <div class="propiedades-card">
-            <img src="img/pc gama media.jpg" alt="fondo de rei" />
-            <h3>JUEGOS DE BAJOS RECURSOS</h3>
-            <p class="JUEGOS">00000</p>
+            <img src="img/pc gama baja.jpg" alt="PC de gama baja" />
+
+            <h3>G700 RAT</h3>
+
+            <p class="JUEGOS">_________________________________________</p>
+
             <p class="descripcion">
-              LOS MEJORES JUEGOS PARA PODER DISFRUTAR DESPUES DE UN LARGO
-              TRABAJO
+              G700 RAT: Usa el seguimiento de malware para recaudar crypto sin
+              rastro alguno.
             </p>
-            <button>Ver detalles</button>
+
+            <button onclick="abrirModal(2)">Ver detalles</button>
           </div>
         </div>
       </section>
 
+      <!-- ==========================
+         CONTACTO
+    =========================== -->
+
       <section id="Contacto">
         <h2>Contacto</h2>
+
         <form>
           <input type="text" placeholder="Nombre" required />
+
           <input type="email" placeholder="Correo electrónico" required />
+
           <textarea placeholder="Mensaje" required></textarea>
+
           <button type="submit">Enviar</button>
         </form>
       </section>
     </main>
 
+    <!-- ==========================
+       PIE DE PÁGINA
+  =========================== -->
+
     <footer>
-      <p>&copy; 2026Premium Homes. Todos los derechos reservados.</p>
+      <p>&copy; 2026 Emanuelito CC. Todos los derechos reservados.</p>
     </footer>
+
+    <!-- ==========================
+       VENTANA EMERGENTE (MODAL)
+  =========================== -->
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <button
+          class="cerrar"
+          onclick="cerrarModal()"
+          aria-label="Cerrar ventana"
+        >
+          ✕
+        </button>
+
+        <h2 id="modal-titulo">Título</h2>
+
+        <img id="modal-imagen" src="" alt="Imagen del programa" />
+
+        <p id="modal-descripcion">Descripción del programa.</p>
+
+        <button class="modal-boton" onclick="cerrarModal()">Entendido</button>
+      </div>
+    </div>
+
+    <!-- ==========================
+       CONEXIÓN JAVASCRIPT
+  =========================== -->
+
+    <script src="script.js"></script>
   </body>
 </html>
