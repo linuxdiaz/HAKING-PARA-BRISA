@@ -11,8 +11,7 @@ const programas = [
     titulo: "888 RAT V1.3.3",
     imagen: "img/pc gama alta.jpg",
     descripcion:
-      "Bienvenido a la sección ULTRA. Aquí encontrarás nuestra selección de juegos, aplicaciones y programas para equipos de gama alta.",
-    youtube: "https://www.youtube.com/",
+      "Bienvenidos a los juguetes de BRISA, este contenido es mas informativo y entretenido para la comunidad. Con el fin de ayudar a entender el funcionamiento de estos programas, Deseamos que su experiencia sea gratificante. Muchas gracias.",
   },
 
   {
